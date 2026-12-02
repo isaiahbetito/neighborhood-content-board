@@ -13219,6 +13219,18 @@ const COMPARISON_GENERATED_PHOTOS: Record<string, string> = {
   [comparisonKey("Vancouver, WA", "Happy Valley, OR")]: "/neighborhood-photos/vancouver-vs-happy-valley.jpeg",
   [comparisonKey("Washougal, WA", "Hockinson, WA")]: "/neighborhood-photos/washougal-vs-hockinson.jpeg",
   [comparisonKey("Tigard, OR", "Tualatin, OR")]: "/neighborhood-photos/tigard-vs-tualatin.jpeg",
+  [comparisonKey("Camas, WA", "Brush Prairie, WA")]: "/neighborhood-photos/camas-vs-brush-prairie.jpeg",
+  [comparisonKey("Camas, WA", "Hockinson, WA")]: "/neighborhood-photos/camas-vs-hockinson.jpeg",
+  [comparisonKey("Camas, WA", "La Center, WA")]: "/neighborhood-photos/camas-vs-la-center.jpeg",
+  [comparisonKey("Camas, WA", "Happy Valley, OR")]: "/neighborhood-photos/camas-vs-happy-valley.jpeg",
+  [comparisonKey("Camas, WA", "Tigard, OR")]: "/neighborhood-photos/camas-vs-tigard.jpeg",
+  [comparisonKey("Camas, WA", "Tualatin, OR")]: "/neighborhood-photos/camas-vs-tualatin.jpeg",
+  [comparisonKey("Camas, WA", "Sherwood, OR")]: "/neighborhood-photos/camas-vs-sherwood.jpeg",
+  [comparisonKey("Camas, WA", "Milwaukie, OR")]: "/neighborhood-photos/camas-vs-milwaukie.jpeg",
+  [comparisonKey("Camas, WA", "Oregon City, OR")]: "/neighborhood-photos/camas-vs-oregon-city.jpeg",
+  [comparisonKey("Camas, WA", "Gresham, OR")]: "/neighborhood-photos/camas-vs-gresham.jpeg",
+  [comparisonKey("Camas, WA", "Hillsboro, OR")]: "/neighborhood-photos/camas-vs-hillsboro.jpeg",
+  [comparisonKey("Camas, WA", "Newberg, OR")]: "/neighborhood-photos/camas-vs-newberg.jpeg",
 };
 
 const AREA_GENERATED_PHOTOS: Record<string, string> = {
